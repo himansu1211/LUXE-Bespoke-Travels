@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #050505;
+  color: #E0C689;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-shadow-gold {
+    text-shadow: 0 0 20px rgba(197, 160, 89, 0.5);
+  }
+  
+  .glow-gold {
+    box-shadow: 0 0 30px rgba(197, 160, 89, 0.4);
+  }
+}
+
